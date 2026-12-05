@@ -1,0 +1,659 @@
+{
+  "file_count": 130,
+  "files": [
+    {
+      "name": "index.html",
+      "sha256": "4dbd763934d4f41ddeffc1ad5be0d0939eea7b2fd12ae5ecd1b6436052e23dc4",
+      "size_bytes": 378213
+    },
+    {
+      "name": "site.css",
+      "sha256": "2cc328bf90c496b42f2c3402b5ef6b33b90959ba4d00b94acd287ba0d4127bcd",
+      "size_bytes": 88781
+    },
+    {
+      "name": "site.js",
+      "sha256": "944f4f027378bf73d53bdbc7a85420dad5fb1696b5b596d0285e29ab38564614",
+      "size_bytes": 8615
+    },
+    {
+      "name": "support.js",
+      "sha256": "45617d5d82ed9e7c3890bb2899dce8973994aabf69f38879860fbb846937f353",
+      "size_bytes": 65990
+    },
+    {
+      "name": "analytics.js",
+      "sha256": "8b43b3a57c666b8720b70d9ebf17e684885a17cfa884c2c2ca136771c3e56ebb",
+      "size_bytes": 19031
+    },
+    {
+      "name": "colombia_departments.geojson",
+      "sha256": "8ca0de2766bbb7f29ebce19fb438d98aff50781520859442da94456c925d8860",
+      "size_bytes": 1226219
+    },
+    {
+      "name": "neighbors.geojson",
+      "sha256": "cbf5b19e088250afde8cb9c4f710d6f60ac8cebba75161ec4ffc3ad14d172b7f",
+      "size_bytes": 8651
+    },
+    {
+      "name": "regional_data.json",
+      "sha256": "cdedc415c8878837e917058cf6422fd32b597fd667a56620bb68f63d963409a2",
+      "size_bytes": 174251
+    },
+    {
+      "name": "indicator_data.json",
+      "sha256": "206168731788cf219d66c638e39acc839983f868b5a61b6ee61c03ba04e21c2f",
+      "size_bytes": 4068900
+    },
+    {
+      "name": "analysis_data.json",
+      "sha256": "bf38f05fb8e7321a0c3071eb1d328eced134ba40baf9f4c55c5d2e924e8533c9",
+      "size_bytes": 39430
+    },
+    {
+      "name": "global_pulse.json",
+      "sha256": "37e5243ced7564f35ccfb39c55ef8b8bbcc0b6a7025d46a5c05b212a00f47206",
+      "size_bytes": 16326
+    },
+    {
+      "name": "news_data.json",
+      "sha256": "601afc2ea15523117a0fd0f737f652e27ce9dcbf24b2149eecaac559f061b221",
+      "size_bytes": 1324150
+    },
+    {
+      "name": "main_chart.png",
+      "sha256": "9e12ffb4cd81bba021ddc7c191ae430a81441e515642585a590439100f75600d",
+      "size_bytes": 61558
+    },
+    {
+      "name": "data_health.md",
+      "sha256": "d699610a5bcc4eabfdc8d5f03329c0bbfb2675aa00e08ca495a0cdfedf3a1de4",
+      "size_bytes": 6285
+    },
+    {
+      "name": "articles.html",
+      "sha256": "b37ce6ffcf0e04c512ee00438a408582ba3b7ac35cf1880a2270e9680598d721",
+      "size_bytes": 7753
+    },
+    {
+      "name": "news.html",
+      "sha256": "7edc9034e07dfd2c760bfa90d67c3785e20ae0aaeed4743eca9707ee7a231f8b",
+      "size_bytes": 177229
+    },
+    {
+      "name": "legislativo.html",
+      "sha256": "244a5e2794189b2c157bbfe633d855678cde088bf78c867a3159442227507502",
+      "size_bytes": 8461
+    },
+    {
+      "name": "indicators.html",
+      "sha256": "3c06343e695d01121fc42514ff9d198ab136c694750183e88fa83d13f232abbc",
+      "size_bytes": 25761
+    },
+    {
+      "name": "departments.html",
+      "sha256": "516144575e9d9a63ac11c0ff9146c565561fd743b94b50f00685fda47b4cf23b",
+      "size_bytes": 15025
+    },
+    {
+      "name": "fixed_income.html",
+      "sha256": "b0f1547b255d97b269bd4b16e282ca0ad40815b0565b95df53500f1530d180e1",
+      "size_bytes": 31551
+    },
+    {
+      "name": "simulador.html",
+      "sha256": "f3f8939ad118416f9796ef90886ea3530c0fb03247054e4c2a8b52c18f9b5f85",
+      "size_bytes": 24113
+    },
+    {
+      "name": "simulador.js",
+      "sha256": "939b3a7ce2e649337621fd7bdaa7677f2981980d4081eaffef52dbba9d09bac8",
+      "size_bytes": 24053
+    },
+    {
+      "name": "visor.html",
+      "sha256": "6b2d2ef261543700b5518520958c4096537075a5ffe12a9bb530ebbddefaab15",
+      "size_bytes": 20557
+    },
+    {
+      "name": "visor.js",
+      "sha256": "77959ba3c2f6a5a6aedcc3b1a6c8e05bcf1b34d9855b4417be8828a7df3da507",
+      "size_bytes": 29685
+    },
+    {
+      "name": "lab.html",
+      "sha256": "fa3dbdfd7122e881f107a94f672153f8cbbe1f2464e1f15f304a59268898ffe7",
+      "size_bytes": 21147
+    },
+    {
+      "name": "about.html",
+      "sha256": "61172ae8c46a392661d3ffa1e17aa1437d75773a78d52e2af235237e82a10b9b",
+      "size_bytes": 39370
+    },
+    {
+      "name": "caso_politica_monetaria.html",
+      "sha256": "ebea4f7990609e48471d9dfd3baede0bae0608ce55e9bb2bbac8b3c64a32af6b",
+      "size_bytes": 115890
+    },
+    {
+      "name": "resumen.html",
+      "sha256": "470128a86fa8dcf4866ad2c23f52407b57ade7a288c3b233966508c61335c706",
+      "size_bytes": 40026
+    },
+    {
+      "name": "trace.html",
+      "sha256": "cfc6a50a4b9f0c209cbb917a77b1b7ce58f45f88664d7619aa9e6340b37c3450",
+      "size_bytes": 38089
+    },
+    {
+      "name": "methodology.html",
+      "sha256": "e6abaf892553d9df2d31426d99a60a12ecc11901e4acbbdb19ab1fccf94b5eff",
+      "size_bytes": 69377
+    },
+    {
+      "name": "status.html",
+      "sha256": "25c63ed0f3e7b79381c95604ad7a5e72a1c3ed318ddeec6c6609d28da7cd5f06",
+      "size_bytes": 21404
+    },
+    {
+      "name": "audit.html",
+      "sha256": "26293719df2092339711c1b003becf78541b46aafc78acb0ef7cdd5eeddf4bec",
+      "size_bytes": 19614
+    },
+    {
+      "name": "linkedin_post.md",
+      "sha256": "298834981591b8815cc37dfe43c7f1530e82f63cb8e617a12f60f0f90428c5f8",
+      "size_bytes": 1346
+    },
+    {
+      "name": "manifest.json",
+      "sha256": "c19f39e7a3b4191c84ac774ba4a275977d3961a4985a396ec95e9f19cce5786b",
+      "size_bytes": 3009
+    },
+    {
+      "name": "CNAME",
+      "sha256": "183350b53bb1bc1331aa91829cf4c0dba480dff14ff459402732ab1ded59448f",
+      "size_bytes": 17
+    },
+    {
+      "name": "indicators/brent_usd.html",
+      "sha256": "8ac29896b8ff8fa756212fcf7a3c2dabe017c3be87bd674e6615b90975977e1c",
+      "size_bytes": 10702
+    },
+    {
+      "name": "indicators/captaciones_publico.html",
+      "sha256": "f8775a2d9a3a85dd0b2ce862c58514404e23f5001e7e1e126fb4225789dcec6d",
+      "size_bytes": 10903
+    },
+    {
+      "name": "indicators/cartera_bruta.html",
+      "sha256": "eb75c49ac90f104c207668b04dfbc4386e277f42746c34976ac68c75cdc4f4f5",
+      "size_bytes": 10764
+    },
+    {
+      "name": "indicators/cartera_vencida.html",
+      "sha256": "c6b49a568f75c927d4759eb4aabb3c337792ee2d7005d19d1e299412fff12635",
+      "size_bytes": 10811
+    },
+    {
+      "name": "indicators/colcap_monthly.html",
+      "sha256": "ef1699dd8411f06cb99e751bd9a908e79928dc656ab6b0236dcb4446b6f803fa",
+      "size_bytes": 10738
+    },
+    {
+      "name": "indicators/dxy_broad.html",
+      "sha256": "f28d3470e93c60fcfd30393d0cb787ef2d5b2fea56a5a87f32c7218c2acc043b",
+      "size_bytes": 10769
+    },
+    {
+      "name": "indicators/embi_proxy_hy.html",
+      "sha256": "aecd7501cf3d7ac0dc6d01767634c9366066e97050fb5f11fe1d573242fa56f1",
+      "size_bytes": 10855
+    },
+    {
+      "name": "indicators/exportaciones_fob.html",
+      "sha256": "4ee9a7d11c383ead4e01fbcce4d456c203c3741cb1ca60a2d2f9ad1739309d0e",
+      "size_bytes": 10901
+    },
+    {
+      "name": "indicators/fed_funds.html",
+      "sha256": "799a711813a6084e2689359cfd4bc462812a0d44f3d5b38accd993601118b7d4",
+      "size_bytes": 10724
+    },
+    {
+      "name": "indicators/ibr_overnight.html",
+      "sha256": "70ac44ede8839f5bcd4240d3658d6726eb2485d3aadc3647f7b42b48615b7201",
+      "size_bytes": 10923
+    },
+    {
+      "name": "indicators/icv.html",
+      "sha256": "ae5d23e0ba0016094de245df60ff215fd0777a4db9606c037164b35243b12fc5",
+      "size_bytes": 10764
+    },
+    {
+      "name": "indicators/importaciones.html",
+      "sha256": "84510911f4d85a3ec38f8053b5361dab70fd885c672f9aef4563a8c81bc1b95e",
+      "size_bytes": 10864
+    },
+    {
+      "name": "indicators/ipc_mom.html",
+      "sha256": "3efa55885f4a5787e96e878834730af910927027a896a507d3ed196d8bd79e0b",
+      "size_bytes": 10790
+    },
+    {
+      "name": "indicators/ipc_yoy.html",
+      "sha256": "5d14b03dab633b26f446516489eabf4b77bf3dccfeeabf1f9861f9ca44bb36ae",
+      "size_bytes": 10769
+    },
+    {
+      "name": "indicators/ise.html",
+      "sha256": "97fab238704b17185d378b007fa9f0cfe668f33a8286506a72126c239d87a6e4",
+      "size_bytes": 10872
+    },
+    {
+      "name": "indicators/policy_rate.html",
+      "sha256": "78ec8dfa8a8408965afb4d8aafdb5aaa9b3f8fb38b6a7fbbdbd2034c700236e0",
+      "size_bytes": 11013
+    },
+    {
+      "name": "indicators/tasa_desocupacion.html",
+      "sha256": "1c02f671a066deed2fcc196ef1008a6168a8993dcd2413dd6502d2080f779272",
+      "size_bytes": 10892
+    },
+    {
+      "name": "indicators/tasa_global_participacion.html",
+      "sha256": "9f051dae16a9cc542c02259be34fed713457838fe4b85c24d19740080446c530",
+      "size_bytes": 11060
+    },
+    {
+      "name": "indicators/tasa_ocupacion.html",
+      "sha256": "8b13bce180f9272fd3ffb27dc4bcd8b4ec99878a53b58f19bcada4f58e26daba",
+      "size_bytes": 10904
+    },
+    {
+      "name": "indicators/tes_10y.html",
+      "sha256": "40501f40a2ab794a2fbacfeedf40aeb6b0f570150895d58fcd45a50e3e588465",
+      "size_bytes": 11259
+    },
+    {
+      "name": "indicators/tes_bei_10y.html",
+      "sha256": "b6725d87cd6e36385324c343a4bc64318cfcf668ac06d369162333f022fb5cc4",
+      "size_bytes": 11269
+    },
+    {
+      "name": "indicators/tes_bei_5y.html",
+      "sha256": "a528c7c162e7a111a9a8aafdcbedc8b085f168c1849960a3b259a60f97757ebe",
+      "size_bytes": 11252
+    },
+    {
+      "name": "indicators/tes_cop_1y.html",
+      "sha256": "2ab3ef09c649a13a460524982d8b364d3624af1746230f55a3d0ca9cf1627367",
+      "size_bytes": 11271
+    },
+    {
+      "name": "indicators/tes_cop_5y.html",
+      "sha256": "6467798cfe177092c744e92ea8d75522fecc60639a08b363aca2add2e732ffa4",
+      "size_bytes": 11278
+    },
+    {
+      "name": "indicators/tes_fwd_5y5y.html",
+      "sha256": "ad50b9f0ecd4cb749bbaa649d0a03fdfcfb4f1549d407af4dc89d73b38d43941",
+      "size_bytes": 11238
+    },
+    {
+      "name": "indicators/tes_slope_10_1.html",
+      "sha256": "03b3c87acc3a8a652014d867d087bebe3ff49e48db631ef38bdba776c1786f2d",
+      "size_bytes": 11289
+    },
+    {
+      "name": "indicators/tes_uvr_10y.html",
+      "sha256": "9554c1e1772cb9186805ad12dfdd57af7f659ed642635e0e8e0f12039f0d4b93",
+      "size_bytes": 11282
+    },
+    {
+      "name": "indicators/tes_uvr_1y.html",
+      "sha256": "6f21aadeb7668db8f8d2368286a085ad4acc598902c241f3b02868c948c8aaec",
+      "size_bytes": 11258
+    },
+    {
+      "name": "indicators/tes_uvr_5y.html",
+      "sha256": "d2d1ffc562519bf057e7a857397d02c17e106e3827a90b6482dc87b67b547f7d",
+      "size_bytes": 11265
+    },
+    {
+      "name": "indicators/trm.html",
+      "sha256": "af4e1a9950ee8a0fde9b94d66ba4b47a229963955eee95a094e010176ee1fad3",
+      "size_bytes": 10807
+    },
+    {
+      "name": "indicators/trm_month_end.html",
+      "sha256": "0059090226f70b1df1696386fc44a76eba1949456fa072a0152b109bdbe5603b",
+      "size_bytes": 10776
+    },
+    {
+      "name": "indicators/trm_monthly_average.html",
+      "sha256": "ede7e3f577912d78dce24370285c7c43a796e0348d4924c7303671c48e03bd17",
+      "size_bytes": 10859
+    },
+    {
+      "name": "departments/amazonas.html",
+      "sha256": "878636f659cb866fca7a55355ee29b0b453f87f91d60ac6d092e5a7a12d24031",
+      "size_bytes": 19750
+    },
+    {
+      "name": "departments/antioquia.html",
+      "sha256": "94d1722f9df9f974c4be8384db6386259502f0d7cc89d6d580d9d8d16f2fd5cc",
+      "size_bytes": 22633
+    },
+    {
+      "name": "departments/arauca.html",
+      "sha256": "0133ac417999d41fb29a36eff17769f09852956d24f388be7300642446d8191c",
+      "size_bytes": 19744
+    },
+    {
+      "name": "departments/atlantico.html",
+      "sha256": "8fdfe7be7daa768d5413e48bb866a13f089289a660ca083a9db25cc9921f6e70",
+      "size_bytes": 22996
+    },
+    {
+      "name": "departments/bogota-d-c.html",
+      "sha256": "7462906d062cfa83b7fd0f7739a815dad5989b9fe340359067bafcd53deaf42b",
+      "size_bytes": 23005
+    },
+    {
+      "name": "departments/bolivar.html",
+      "sha256": "d1ae853ea79958c9ac859c88a34bf971921c99c22e7144e03256f6f77834b642",
+      "size_bytes": 22763
+    },
+    {
+      "name": "departments/boyaca.html",
+      "sha256": "ac4aa575ea19380427f30a9c86db34affdc015dc7b5db248aa117e5eae429589",
+      "size_bytes": 22692
+    },
+    {
+      "name": "departments/caldas.html",
+      "sha256": "d497a4f4e3d52fed97f7a0197b167363e1004464e29123f7feccaa90b65a52fb",
+      "size_bytes": 21769
+    },
+    {
+      "name": "departments/caqueta.html",
+      "sha256": "cc6a0a1350318cf6efea62ad010fba2c42aaa088e0e33dff29d7ad7811f702b7",
+      "size_bytes": 20118
+    },
+    {
+      "name": "departments/casanare.html",
+      "sha256": "ad09fd10f8fd8e8c050d75176522a9426ad49e1022920f2d0d704191b6d9c2a5",
+      "size_bytes": 19799
+    },
+    {
+      "name": "departments/cauca.html",
+      "sha256": "958640a75b0f41e2b553e0bb3fc3ed075a300d32f036856fe7d66339af48ee2a",
+      "size_bytes": 21381
+    },
+    {
+      "name": "departments/cesar.html",
+      "sha256": "d383a94afb9a899caa65516eb731383a6903c93f719967b84a6bef34afa1ff50",
+      "size_bytes": 22644
+    },
+    {
+      "name": "departments/choco.html",
+      "sha256": "c9d56733a57a609a18c8c954009715348519c0d98e316969245078528c684503",
+      "size_bytes": 20476
+    },
+    {
+      "name": "departments/cordoba.html",
+      "sha256": "baa01b8c6e781f716515d6bf35f697237dcb7e2ecbe9972c8642d1bea2cf8e44",
+      "size_bytes": 22583
+    },
+    {
+      "name": "departments/cundinamarca.html",
+      "sha256": "9351619a8ecf493371183088d617621e0ac21c6fb47294c10aa0fe9d1993681f",
+      "size_bytes": 21325
+    },
+    {
+      "name": "departments/guainia.html",
+      "sha256": "f0336ec05445e52c30a73a83e1a4899a896e1786825685a83b5d6946cf8a001f",
+      "size_bytes": 19735
+    },
+    {
+      "name": "departments/guaviare.html",
+      "sha256": "b4c3a44844c6b23aacb9db36db872f84f48a2ad646ebd9bfb3c4fe5142405f06",
+      "size_bytes": 19753
+    },
+    {
+      "name": "departments/huila.html",
+      "sha256": "73659679a39a496da71409669fe423e7704305fecf6704b4892771e772725a82",
+      "size_bytes": 22079
+    },
+    {
+      "name": "departments/la-guajira.html",
+      "sha256": "049f968891eb75c704be3c67dcc11d2a726031b501045bca8cdacab85737b2e3",
+      "size_bytes": 21369
+    },
+    {
+      "name": "departments/magdalena.html",
+      "sha256": "60fcf9b12c2b1145d437fc7a5af64c7553287a569f0153bd71ab5178ef99730c",
+      "size_bytes": 22667
+    },
+    {
+      "name": "departments/meta.html",
+      "sha256": "07800efccbda4b05cd36fa8e4523b429ee032ffd0f8a396bb8d2d4aaa4de0a14",
+      "size_bytes": 22249
+    },
+    {
+      "name": "departments/narino.html",
+      "sha256": "d70465aafe11d620dfbfa104c519aadafbf90ad5c475a46259cac8cd911e6f6c",
+      "size_bytes": 19771
+    },
+    {
+      "name": "departments/norte-de-santander.html",
+      "sha256": "6c52ee8c88b5e32b88c3fade3cbab6fb3c39ce55feca6e2fdaa788ae07bf7d80",
+      "size_bytes": 22901
+    },
+    {
+      "name": "departments/putumayo.html",
+      "sha256": "39b1dc9c137fbd3f31947b86215b8c2779901c9b5a0e27956f2a2eeaaa426a4d",
+      "size_bytes": 22734
+    },
+    {
+      "name": "departments/quindio.html",
+      "sha256": "d802b2203f87bfa5558e1158311e9384588f97dd6565d51fe2084440eb3f87e6",
+      "size_bytes": 22594
+    },
+    {
+      "name": "departments/risaralda.html",
+      "sha256": "9efc7026e3056ca39e997e1f745edacba0af9d8d9f6e8450f6dc2197b956b9dc",
+      "size_bytes": 22708
+    },
+    {
+      "name": "departments/san-andres-providencia-y-santa-catalina-archipielago.html",
+      "sha256": "c6b71a0308fbdc9abc6eb49b6b0d615de4f90e1b93a2d17e3d69ee1ba4031a01",
+      "size_bytes": 21485
+    },
+    {
+      "name": "departments/santander.html",
+      "sha256": "7f100356e2ab91723432fb337ad576eea287a9fe6ad1300e8a0bea3df1524af1",
+      "size_bytes": 22910
+    },
+    {
+      "name": "departments/sucre.html",
+      "sha256": "ea014f267fa833f232458831deeeeb7bc66bb2a9427f70820f6aab00554a1f62",
+      "size_bytes": 21659
+    },
+    {
+      "name": "departments/tolima.html",
+      "sha256": "2b151041a2439bbb6893d96343886fdc509e089696c8fd57f8f208b61e4a0426",
+      "size_bytes": 22452
+    },
+    {
+      "name": "departments/valle-del-cauca.html",
+      "sha256": "65fcd24b3c792668cf8b42838035631747845b9082e253d7235cb0a75ebf12a7",
+      "size_bytes": 22989
+    },
+    {
+      "name": "departments/vaupes.html",
+      "sha256": "f6e267b50daedf72a1f7dab5b686e09ae858eaa554877ca68f4826c52b70fa4b",
+      "size_bytes": 19710
+    },
+    {
+      "name": "departments/vichada.html",
+      "sha256": "2bc0c57eaea6e78bb86b9721f96776499c0885b8b103c6297445508475ae26d9",
+      "size_bytes": 19730
+    },
+    {
+      "name": "data/alerts.json",
+      "sha256": "02de8b0f3436bf8640adf805d14adee6b226e15a4e90214610a5efe1e14bb52f",
+      "size_bytes": 4106
+    },
+    {
+      "name": "data/analysis.json",
+      "sha256": "a615503beb6312f8698e0c570021341b293b5e881f2173fed0a7047ac0b36fff",
+      "size_bytes": 40576
+    },
+    {
+      "name": "data/bvc.json",
+      "sha256": "0f2c1321c6f46c2b4b984bff463bae260ef8e976a75993f23f1fe0bd4d5039aa",
+      "size_bytes": 526364
+    },
+    {
+      "name": "data/global.json",
+      "sha256": "80367a8da0aa3d5df25bb2638cb0b20562147986c5051f205c8584ad4fdfacf0",
+      "size_bytes": 16370
+    },
+    {
+      "name": "data/manifest.json",
+      "sha256": "11f823d53e589f99af99275893019e4205bc0368a422677035b66e4f8e93e7e4",
+      "size_bytes": 25235
+    },
+    {
+      "name": "data/news.json",
+      "sha256": "870b99e31e7263d276d2a6fcc93b7626cbd2e0995ff942ed7ed61a442354cad1",
+      "size_bytes": 454739
+    },
+    {
+      "name": "data/regions.json",
+      "sha256": "2df1834966df084495453bf10cd24b861eb7b722814d14d0465ccd9a974b5b7c",
+      "size_bytes": 163981
+    },
+    {
+      "name": "data/search.json",
+      "sha256": "9604ad8ee73231424f895389d97ae5967004643fcaf0a001c2273dc9ff1d0f74",
+      "size_bytes": 39030
+    },
+    {
+      "name": "data/series.json",
+      "sha256": "217ac2314d3cbd209c9e27eecead9211d3143939b27537494d1815e0c1fb1a91",
+      "size_bytes": 15110
+    },
+    {
+      "name": "data/simulador.json",
+      "sha256": "500a1b89352eb39bd311c7c382abbb6afdecaeb4387ccf1114ea096c6ba247a9",
+      "size_bytes": 2959
+    },
+    {
+      "name": "data/today.json",
+      "sha256": "f884dc982586688ec1a89f54689cd7a6270d6a369f25333223c395f5c5864b83",
+      "size_bytes": 6032
+    },
+    {
+      "name": "data/visor.json",
+      "sha256": "e0961fd37cdda976e359e75cd069c32f055808097425f9acae853088fe0ba105",
+      "size_bytes": 8393
+    },
+    {
+      "name": "fonts/OFL.txt",
+      "sha256": "2af4fff5acb3ce4b400c8a003e96d817813f3a18c0c9ffb529534cf446f20aff",
+      "size_bytes": 4837
+    },
+    {
+      "name": "fonts/fraunces-latin-400-normal.woff2",
+      "sha256": "e558f39453a9c611908be04294b50dea5f21ae6c49b41c6e47f4115e91f90209",
+      "size_bytes": 17968
+    },
+    {
+      "name": "fonts/fraunces-latin-500-normal.woff2",
+      "sha256": "7975c1ef7caf89d0606dd985d35abe31a619c19262cf13f5a05938cc68fb27b2",
+      "size_bytes": 18000
+    },
+    {
+      "name": "fonts/fraunces-latin-600-normal.woff2",
+      "sha256": "3a1de7711d147bad4422825045f87597fd77cca72e7c96d3b0a81735d00dda82",
+      "size_bytes": 18096
+    },
+    {
+      "name": "fonts/ibm-plex-mono-latin-400-normal.woff2",
+      "sha256": "08949f728dc52d528e69b1667d15c89a5686a4ee9a296ff90983985f99c380f7",
+      "size_bytes": 14708
+    },
+    {
+      "name": "fonts/ibm-plex-mono-latin-500-normal.woff2",
+      "sha256": "01d285447409c8a588692162439a038b8cbd7871309ee20267b0d2d91c6e8e22",
+      "size_bytes": 14888
+    },
+    {
+      "name": "fonts/ibm-plex-mono-latin-600-normal.woff2",
+      "sha256": "0d1f0b8d0722224e32e9f28261bdc86c79115be73444ae5eceb73976a1bcdf83",
+      "size_bytes": 15620
+    },
+    {
+      "name": "fonts/ibm-plex-mono-latin-700-normal.woff2",
+      "sha256": "4f84d86cfd060f4ded334358ff8a4c81d4db2ed5addd568359d693f44a87765a",
+      "size_bytes": 14908
+    },
+    {
+      "name": "fonts/ibm-plex-sans-latin-400-normal.woff2",
+      "sha256": "3b646991d30055a93a4ecc499713d4347953a74a947ecab435ab72070cbdab0e",
+      "size_bytes": 22588
+    },
+    {
+      "name": "fonts/ibm-plex-sans-latin-500-normal.woff2",
+      "sha256": "0717336fb31fcdcde4b8deb3675bb4a0f7f6d484864afcd6751ac29975962203",
+      "size_bytes": 24184
+    },
+    {
+      "name": "fonts/ibm-plex-sans-latin-600-normal.woff2",
+      "sha256": "8960851d691c054ed38e259bdcf1a6190d157b4203ed5bb32c632a863fb8ec2f",
+      "size_bytes": 24252
+    },
+    {
+      "name": "fonts/ibm-plex-sans-latin-700-normal.woff2",
+      "sha256": "42e7b0c143c19df9d99fd896e76b48f846edf0902d200bc29796b34d12c33aa7",
+      "size_bytes": 22832
+    },
+    {
+      "name": "vendor/MAPLIBRE_LICENSE.txt",
+      "sha256": "ee5fc05a0677eaf69601d2c7db0d9ecd6cc27c3abc1d0733bc9ed34707cf8ef2",
+      "size_bytes": 5984
+    },
+    {
+      "name": "vendor/REACT_LICENSE.txt",
+      "sha256": "f08a94bfb0bdc1d7f1cb59badaf0f8c551b10db871185622dbf1fd036affa9cb",
+      "size_bytes": 1107
+    },
+    {
+      "name": "vendor/maplibre-gl.css",
+      "sha256": "ab1e70d59ec40465bae7e7030da2f3ccf28133fd502e62bd598eefbadfd7a732",
+      "size_bytes": 70024
+    },
+    {
+      "name": "vendor/maplibre-gl.js",
+      "sha256": "45a9b07a9189ce56054c620a947ccf41e291e58c95e9b61533b740aaa65ee5cb",
+      "size_bytes": 1056837
+    },
+    {
+      "name": "vendor/react-dom.production.min.js",
+      "sha256": "13b1c0705b9fa93346936ed98bd4a858fea4cdacdb09e564f897c5ba6bd0943a",
+      "size_bytes": 132102
+    },
+    {
+      "name": "vendor/react.production.min.js",
+      "sha256": "d72610e728466bf70f27ecc9a1a14580fd8f1e75b977aa0612146cab0e80a3fe",
+      "size_bytes": 10782
+    }
+  ],
+  "packaged_at": "2026-12-05T19:43:34.592193+00:00",
+  "publication_version": "v2026.12.05",
+  "schema_version": "2.0",
+  "source_commit": "6e28f7b32d4bce9ff6fa97f3dc6ed4ec8496fa98"
+}
