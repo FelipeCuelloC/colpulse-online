@@ -1,0 +1,160 @@
+{
+  "files": [
+    {
+      "name": "about.html",
+      "size_bytes": 39370
+    },
+    {
+      "name": "alerts_data.json",
+      "size_bytes": 4071
+    },
+    {
+      "name": "analysis_data.json",
+      "size_bytes": 39436
+    },
+    {
+      "name": "analytics.js",
+      "size_bytes": 19031
+    },
+    {
+      "name": "articles.html",
+      "size_bytes": 7753
+    },
+    {
+      "name": "audit.html",
+      "size_bytes": 19614
+    },
+    {
+      "name": "bvc_equities.json",
+      "size_bytes": 527048
+    },
+    {
+      "name": "caso_politica_monetaria.html",
+      "size_bytes": 116213
+    },
+    {
+      "name": "colombia_departments.geojson",
+      "size_bytes": 1226219
+    },
+    {
+      "name": "colombia_today.json",
+      "size_bytes": 6033
+    },
+    {
+      "name": "data_health.md",
+      "size_bytes": 6287
+    },
+    {
+      "name": "departments.html",
+      "size_bytes": 15025
+    },
+    {
+      "name": "fixed_income.html",
+      "size_bytes": 31551
+    },
+    {
+      "name": "global_pulse.json",
+      "size_bytes": 16322
+    },
+    {
+      "name": "index.html",
+      "size_bytes": 378213
+    },
+    {
+      "name": "indicator_data.json",
+      "size_bytes": 4070672
+    },
+    {
+      "name": "indicators.html",
+      "size_bytes": 25761
+    },
+    {
+      "name": "lab.html",
+      "size_bytes": 21147
+    },
+    {
+      "name": "legislativo.html",
+      "size_bytes": 8461
+    },
+    {
+      "name": "linkedin_post.md",
+      "size_bytes": 1346
+    },
+    {
+      "name": "main_chart.png",
+      "size_bytes": 61558
+    },
+    {
+      "name": "methodology.html",
+      "size_bytes": 69377
+    },
+    {
+      "name": "model_registry.md",
+      "size_bytes": 1049
+    },
+    {
+      "name": "neighbors.geojson",
+      "size_bytes": 8651
+    },
+    {
+      "name": "news.html",
+      "size_bytes": 219038
+    },
+    {
+      "name": "news_data.json",
+      "size_bytes": 1359106
+    },
+    {
+      "name": "regional_data.json",
+      "size_bytes": 174251
+    },
+    {
+      "name": "resumen.html",
+      "size_bytes": 40130
+    },
+    {
+      "name": "simulador.html",
+      "size_bytes": 24113
+    },
+    {
+      "name": "simulador.js",
+      "size_bytes": 24053
+    },
+    {
+      "name": "site.css",
+      "size_bytes": 88781
+    },
+    {
+      "name": "site.js",
+      "size_bytes": 8615
+    },
+    {
+      "name": "status.html",
+      "size_bytes": 21404
+    },
+    {
+      "name": "support.js",
+      "size_bytes": 65990
+    },
+    {
+      "name": "trace.html",
+      "size_bytes": 38093
+    },
+    {
+      "name": "visor.html",
+      "size_bytes": 20557
+    },
+    {
+      "name": "visor.js",
+      "size_bytes": 29685
+    }
+  ],
+  "generated_at": "2026-12-10T01:51:30.578364+00:00",
+  "health_counts": {
+    "ok": 17,
+    "stale": 12,
+    "warning": 3
+  },
+  "latest_period": "2026-12-08",
+  "publish_blocking_count": 0
+}
